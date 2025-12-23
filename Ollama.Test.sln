@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ollama.Test", "Ollama.Test\Ollama.Test.csproj", "{B5553D3E-32B2-44C6-ACA7-57D2163DD180}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AICodeReviewer", "AICodeReviewer\AICodeReviewer.csproj", "{1423E76D-8032-457F-B5AA-FA1804B92A57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5553D3E-32B2-44C6-ACA7-57D2163DD180}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5553D3E-32B2-44C6-ACA7-57D2163DD180}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5553D3E-32B2-44C6-ACA7-57D2163DD180}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5553D3E-32B2-44C6-ACA7-57D2163DD180}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1423E76D-8032-457F-B5AA-FA1804B92A57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1423E76D-8032-457F-B5AA-FA1804B92A57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1423E76D-8032-457F-B5AA-FA1804B92A57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1423E76D-8032-457F-B5AA-FA1804B92A57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D93F9D5B-62B0-4AE3-B69D-62EE8FE3B041}
+	EndGlobalSection
+EndGlobal
